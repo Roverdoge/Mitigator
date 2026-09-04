@@ -1,0 +1,1005 @@
+{
+  "reject_label": "UNMAPPED",
+  "actions": [
+    {
+      "action_id": "ACT-031",
+      "canonical_name": "RESTRICT_SHELL_ACCESS",
+      "definition": "A HOST mitigation transition applying `restrict` in the `access_control` namespace, typically targeting `interactive_shell_access` to establish `access_scope`.",
+      "transition_signature": {
+        "operator_family": "restrict",
+        "target_namespace": "access_control",
+        "dominant_target_type": "interactive_shell_access",
+        "dominant_postcondition": "access_scope"
+      },
+      "decision_boundary": "Choose ACT-031 when the expressed transition uses operator `restrict` over namespace `access_control` and its target/postcondition is closest to `interactive_shell_access` / `access_scope`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-026"
+        },
+        {
+          "action_id": "ACT-016"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-029",
+      "canonical_name": "SET_CONFIGURATION",
+      "definition": "A HOST mitigation transition applying `set` in the `config` namespace, typically targeting `controller_operating_mode` to establish `config`.",
+      "transition_signature": {
+        "operator_family": "set",
+        "target_namespace": "config",
+        "dominant_target_type": "controller_operating_mode",
+        "dominant_postcondition": "config"
+      },
+      "decision_boundary": "Choose ACT-029 when the expressed transition uses operator `set` over namespace `config` and its target/postcondition is closest to `controller_operating_mode` / `config`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-005"
+        },
+        {
+          "action_id": "ACT-040"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-048",
+      "canonical_name": "DISABLE_WEB_SERVICE",
+      "definition": "A HOST mitigation transition applying `disable` in the `service` namespace, typically targeting `webserver` to establish `service_state`.",
+      "transition_signature": {
+        "operator_family": "disable",
+        "target_namespace": "service",
+        "dominant_target_type": "webserver",
+        "dominant_postcondition": "service_state"
+      },
+      "decision_boundary": "Choose ACT-048 when the expressed transition uses operator `disable` over namespace `service` and its target/postcondition is closest to `webserver` / `service_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-042"
+        },
+        {
+          "action_id": "ACT-043"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-037",
+      "canonical_name": "ENABLE_APPLICATION_FEATURE",
+      "definition": "A HOST mitigation transition applying `enable` in the `application_feature` namespace, typically targeting `security_feature` to establish `feature_state`.",
+      "transition_signature": {
+        "operator_family": "enable",
+        "target_namespace": "application_feature",
+        "dominant_target_type": "security_feature",
+        "dominant_postcondition": "feature_state"
+      },
+      "decision_boundary": "Choose ACT-037 when the expressed transition uses operator `enable` over namespace `application_feature` and its target/postcondition is closest to `security_feature` / `feature_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-046"
+        },
+        {
+          "action_id": "ACT-032"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-020",
+      "canonical_name": "BLOCK_FIREWALL_TRAFFIC",
+      "definition": "A HOST mitigation transition applying `block` in the `firewall` namespace, typically targeting `firewall_rule` to establish `firewall_rule`.",
+      "transition_signature": {
+        "operator_family": "block",
+        "target_namespace": "firewall",
+        "dominant_target_type": "firewall_rule",
+        "dominant_postcondition": "firewall_rule"
+      },
+      "decision_boundary": "Choose ACT-020 when the expressed transition uses operator `block` over namespace `firewall` and its target/postcondition is closest to `firewall_rule` / `firewall_rule`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-023"
+        },
+        {
+          "action_id": "ACT-021"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-014",
+      "canonical_name": "RESTRICT_PORT_ACCESS",
+      "definition": "A HOST mitigation transition applying `restrict` in the `port` namespace, typically targeting `tcp_port` to establish `port_access`.",
+      "transition_signature": {
+        "operator_family": "restrict",
+        "target_namespace": "port",
+        "dominant_target_type": "tcp_port",
+        "dominant_postcondition": "port_access"
+      },
+      "decision_boundary": "Choose ACT-014 when the expressed transition uses operator `restrict` over namespace `port` and its target/postcondition is closest to `tcp_port` / `port_access`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-038"
+        },
+        {
+          "action_id": "ACT-015"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-046",
+      "canonical_name": "USE_MALWARE_PROTECTION",
+      "definition": "A HOST mitigation transition applying `use` in the `application_feature` namespace, typically targeting `malware_protection` to establish `feature_usage`.",
+      "transition_signature": {
+        "operator_family": "use",
+        "target_namespace": "application_feature",
+        "dominant_target_type": "malware_protection",
+        "dominant_postcondition": "feature_usage"
+      },
+      "decision_boundary": "Choose ACT-046 when the expressed transition uses operator `use` over namespace `application_feature` and its target/postcondition is closest to `malware_protection` / `feature_usage`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-037"
+        },
+        {
+          "action_id": "ACT-001"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-044",
+      "canonical_name": "SET_AUTHENTICATION_POLICY",
+      "definition": "A HOST mitigation transition applying `set` in the `authentication` namespace, typically targeting `application_password` to establish `password_state`.",
+      "transition_signature": {
+        "operator_family": "set",
+        "target_namespace": "authentication",
+        "dominant_target_type": "application_password",
+        "dominant_postcondition": "password_state"
+      },
+      "decision_boundary": "Choose ACT-044 when the expressed transition uses operator `set` over namespace `authentication` and its target/postcondition is closest to `application_password` / `password_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-033"
+        },
+        {
+          "action_id": "ACT-035"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-028",
+      "canonical_name": "SET_ACCESS_CONTROL_POLICY",
+      "definition": "A HOST mitigation transition applying `set` in the `access_control` namespace, typically targeting `access_control_list` to establish `access_control_state`.",
+      "transition_signature": {
+        "operator_family": "set",
+        "target_namespace": "access_control",
+        "dominant_target_type": "access_control_list",
+        "dominant_postcondition": "access_control_state"
+      },
+      "decision_boundary": "Choose ACT-028 when the expressed transition uses operator `set` over namespace `access_control` and its target/postcondition is closest to `access_control_list` / `access_control_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-026"
+        },
+        {
+          "action_id": "ACT-016"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-017",
+      "canonical_name": "BLOCK_KERNEL_MODULE_LOAD",
+      "definition": "A HOST mitigation transition applying `block` in the `kernel_module` namespace, typically targeting `kernel_module` to establish `module_load_state`.",
+      "transition_signature": {
+        "operator_family": "block",
+        "target_namespace": "kernel_module",
+        "dominant_target_type": "kernel_module",
+        "dominant_postcondition": "module_load_state"
+      },
+      "decision_boundary": "Choose ACT-017 when the expressed transition uses operator `block` over namespace `kernel_module` and its target/postcondition is closest to `kernel_module` / `module_load_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-025"
+        },
+        {
+          "action_id": "ACT-016"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-041",
+      "canonical_name": "REMOVE_PACKAGE",
+      "definition": "A HOST mitigation transition applying `remove` in the `package` namespace, typically targeting `webkitgtk3` to establish `package_state`.",
+      "transition_signature": {
+        "operator_family": "remove",
+        "target_namespace": "package",
+        "dominant_target_type": "webkitgtk3",
+        "dominant_postcondition": "package_state"
+      },
+      "decision_boundary": "Choose ACT-041 when the expressed transition uses operator `remove` over namespace `package` and its target/postcondition is closest to `webkitgtk3` / `package_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-022"
+        },
+        {
+          "action_id": "ACT-036"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-012",
+      "canonical_name": "RESTART_SERVICE",
+      "definition": "A HOST mitigation transition applying `restart` in the `service` namespace, typically targeting `host_system` to establish `runtime_state`.",
+      "transition_signature": {
+        "operator_family": "restart",
+        "target_namespace": "service",
+        "dominant_target_type": "host_system",
+        "dominant_postcondition": "runtime_state"
+      },
+      "decision_boundary": "Choose ACT-012 when the expressed transition uses operator `restart` over namespace `service` and its target/postcondition is closest to `host_system` / `runtime_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-002"
+        },
+        {
+          "action_id": "ACT-045"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-016",
+      "canonical_name": "BLOCK_COMMAND_ACCESS",
+      "definition": "A HOST mitigation transition applying `block` in the `access_control` namespace, typically targeting `command_line_interface_access` to establish `access_state`.",
+      "transition_signature": {
+        "operator_family": "block",
+        "target_namespace": "access_control",
+        "dominant_target_type": "command_line_interface_access",
+        "dominant_postcondition": "access_state"
+      },
+      "decision_boundary": "Choose ACT-016 when the expressed transition uses operator `block` over namespace `access_control` and its target/postcondition is closest to `command_line_interface_access` / `access_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-031"
+        },
+        {
+          "action_id": "ACT-028"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-024",
+      "canonical_name": "APPLY_SECURITY_CONFIGURATION",
+      "definition": "A HOST mitigation transition applying `apply` in the `protocol` namespace, typically targeting `acl_firewall_configuration` to establish `security_hardening`.",
+      "transition_signature": {
+        "operator_family": "apply",
+        "target_namespace": "protocol",
+        "dominant_target_type": "acl_firewall_configuration",
+        "dominant_postcondition": "security_hardening"
+      },
+      "decision_boundary": "Choose ACT-024 when the expressed transition uses operator `apply` over namespace `protocol` and its target/postcondition is closest to `acl_firewall_configuration` / `security_hardening`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-026"
+        },
+        {
+          "action_id": "ACT-046"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-022",
+      "canonical_name": "INSTALL_PACKAGE",
+      "definition": "A HOST mitigation transition applying `install` in the `package` namespace, typically targeting `antivirus_software` to establish `package_state`.",
+      "transition_signature": {
+        "operator_family": "install",
+        "target_namespace": "package",
+        "dominant_target_type": "antivirus_software",
+        "dominant_postcondition": "package_state"
+      },
+      "decision_boundary": "Choose ACT-022 when the expressed transition uses operator `install` over namespace `package` and its target/postcondition is closest to `antivirus_software` / `package_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-011"
+        },
+        {
+          "action_id": "ACT-041"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-011",
+      "canonical_name": "UPGRADE_PACKAGE",
+      "definition": "A HOST mitigation transition applying `upgrade` in the `package` namespace, typically targeting `vpn_software` to establish `package_version`.",
+      "transition_signature": {
+        "operator_family": "upgrade",
+        "target_namespace": "package",
+        "dominant_target_type": "vpn_software",
+        "dominant_postcondition": "package_version"
+      },
+      "decision_boundary": "Choose ACT-011 when the expressed transition uses operator `upgrade` over namespace `package` and its target/postcondition is closest to `vpn_software` / `package_version`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-022"
+        },
+        {
+          "action_id": "ACT-041"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-034",
+      "canonical_name": "AVOID_APPLICATION_FEATURE",
+      "definition": "A HOST mitigation transition applying `avoid` in the `application_feature` namespace, typically targeting `default_typing` to establish `usage_state`.",
+      "transition_signature": {
+        "operator_family": "avoid",
+        "target_namespace": "application_feature",
+        "dominant_target_type": "default_typing",
+        "dominant_postcondition": "usage_state"
+      },
+      "decision_boundary": "Choose ACT-034 when the expressed transition uses operator `avoid` over namespace `application_feature` and its target/postcondition is closest to `default_typing` / `usage_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-046"
+        },
+        {
+          "action_id": "ACT-001"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-032",
+      "canonical_name": "RESTRICT_APPLICATION_FEATURE",
+      "definition": "A HOST mitigation transition applying `restrict` in the `application_feature` namespace, typically targeting `application_interaction` to establish `network_connection_scope`.",
+      "transition_signature": {
+        "operator_family": "restrict",
+        "target_namespace": "application_feature",
+        "dominant_target_type": "application_interaction",
+        "dominant_postcondition": "network_connection_scope"
+      },
+      "decision_boundary": "Choose ACT-032 when the expressed transition uses operator `restrict` over namespace `application_feature` and its target/postcondition is closest to `application_interaction` / `network_connection_scope`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-010"
+        },
+        {
+          "action_id": "ACT-037"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-043",
+      "canonical_name": "DISABLE_PROTOCOL",
+      "definition": "A HOST mitigation transition applying `disable` in the `protocol` namespace, typically targeting `communication_channel` to establish `protocol_state`.",
+      "transition_signature": {
+        "operator_family": "disable",
+        "target_namespace": "protocol",
+        "dominant_target_type": "communication_channel",
+        "dominant_postcondition": "protocol_state"
+      },
+      "decision_boundary": "Choose ACT-043 when the expressed transition uses operator `disable` over namespace `protocol` and its target/postcondition is closest to `communication_channel` / `protocol_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-048"
+        },
+        {
+          "action_id": "ACT-013"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-015",
+      "canonical_name": "BLOCK_PORT_ACCESS",
+      "definition": "A HOST mitigation transition applying `block` in the `port` namespace, typically targeting `tcp_port` to establish `port_access`.",
+      "transition_signature": {
+        "operator_family": "block",
+        "target_namespace": "port",
+        "dominant_target_type": "tcp_port",
+        "dominant_postcondition": "port_access"
+      },
+      "decision_boundary": "Choose ACT-015 when the expressed transition uses operator `block` over namespace `port` and its target/postcondition is closest to `tcp_port` / `port_access`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-014"
+        },
+        {
+          "action_id": "ACT-038"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-008",
+      "canonical_name": "VALIDATE_FILE_INTEGRITY",
+      "definition": "A HOST mitigation transition applying `validate` in the `file` namespace, typically targeting `project_files` to establish `validation_state`.",
+      "transition_signature": {
+        "operator_family": "validate",
+        "target_namespace": "file",
+        "dominant_target_type": "project_files",
+        "dominant_postcondition": "validation_state"
+      },
+      "decision_boundary": "Choose ACT-008 when the expressed transition uses operator `validate` over namespace `file` and its target/postcondition is closest to `project_files` / `validation_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-026"
+        },
+        {
+          "action_id": "ACT-024"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-039",
+      "canonical_name": "DISABLE_SECURITY_POLICY",
+      "definition": "A HOST mitigation transition applying `disable` in the `config` namespace, typically targeting `security_policy` to establish `security_policy_state`.",
+      "transition_signature": {
+        "operator_family": "disable",
+        "target_namespace": "config",
+        "dominant_target_type": "security_policy",
+        "dominant_postcondition": "security_policy_state"
+      },
+      "decision_boundary": "Choose ACT-039 when the expressed transition uses operator `disable` over namespace `config` and its target/postcondition is closest to `security_policy` / `security_policy_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-048"
+        },
+        {
+          "action_id": "ACT-040"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-018",
+      "canonical_name": "RESTRICT_FIREWALL_ACCESS",
+      "definition": "A HOST mitigation transition applying `restrict` in the `firewall` namespace, typically targeting `host_firewall` to establish `network_access`.",
+      "transition_signature": {
+        "operator_family": "restrict",
+        "target_namespace": "firewall",
+        "dominant_target_type": "host_firewall",
+        "dominant_postcondition": "network_access"
+      },
+      "decision_boundary": "Choose ACT-018 when the expressed transition uses operator `restrict` over namespace `firewall` and its target/postcondition is closest to `host_firewall` / `network_access`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-019"
+        },
+        {
+          "action_id": "ACT-023"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-047",
+      "canonical_name": "USE_SECURE_PROTOCOL",
+      "definition": "A HOST mitigation transition applying `use` in the `protocol` namespace, typically targeting `communication_link` to establish `communication_security`.",
+      "transition_signature": {
+        "operator_family": "use",
+        "target_namespace": "protocol",
+        "dominant_target_type": "communication_link",
+        "dominant_postcondition": "communication_security"
+      },
+      "decision_boundary": "Choose ACT-047 when the expressed transition uses operator `use` over namespace `protocol` and its target/postcondition is closest to `communication_link` / `communication_security`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-027"
+        },
+        {
+          "action_id": "ACT-013"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-030",
+      "canonical_name": "USE_FIREWALL",
+      "definition": "A HOST mitigation transition applying `use` in the `firewall` namespace, typically targeting `firewall` to establish `access_state`.",
+      "transition_signature": {
+        "operator_family": "use",
+        "target_namespace": "firewall",
+        "dominant_target_type": "firewall",
+        "dominant_postcondition": "access_state"
+      },
+      "decision_boundary": "Choose ACT-030 when the expressed transition uses operator `use` over namespace `firewall` and its target/postcondition is closest to `firewall` / `access_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-023"
+        },
+        {
+          "action_id": "ACT-021"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-040",
+      "canonical_name": "REMOVE_CONFIGURATION",
+      "definition": "A HOST mitigation transition applying `remove` in the `config` namespace, typically targeting `command_line_option` to establish `config`.",
+      "transition_signature": {
+        "operator_family": "remove",
+        "target_namespace": "config",
+        "dominant_target_type": "command_line_option",
+        "dominant_postcondition": "config"
+      },
+      "decision_boundary": "Choose ACT-040 when the expressed transition uses operator `remove` over namespace `config` and its target/postcondition is closest to `command_line_option` / `config`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-039"
+        },
+        {
+          "action_id": "ACT-005"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-036",
+      "canonical_name": "REMOVE_FILE",
+      "definition": "A HOST mitigation transition applying `remove` in the `file` namespace, typically targeting `log_file` to establish `file_state`.",
+      "transition_signature": {
+        "operator_family": "remove",
+        "target_namespace": "file",
+        "dominant_target_type": "log_file",
+        "dominant_postcondition": "file_state"
+      },
+      "decision_boundary": "Choose ACT-036 when the expressed transition uses operator `remove` over namespace `file` and its target/postcondition is closest to `log_file` / `file_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-006"
+        },
+        {
+          "action_id": "ACT-041"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-021",
+      "canonical_name": "SET_FIREWALL_POLICY",
+      "definition": "A HOST mitigation transition applying `set` in the `firewall` namespace, typically targeting `host_based_firewall` to establish `firewall_state`.",
+      "transition_signature": {
+        "operator_family": "set",
+        "target_namespace": "firewall",
+        "dominant_target_type": "host_based_firewall",
+        "dominant_postcondition": "firewall_state"
+      },
+      "decision_boundary": "Choose ACT-021 when the expressed transition uses operator `set` over namespace `firewall` and its target/postcondition is closest to `host_based_firewall` / `firewall_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-030"
+        },
+        {
+          "action_id": "ACT-020"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-006",
+      "canonical_name": "ADD_FILE_RULE",
+      "definition": "A HOST mitigation transition applying `add` in the `file` namespace, typically targeting `modprobe_configuration_file` to establish `file_content`.",
+      "transition_signature": {
+        "operator_family": "add",
+        "target_namespace": "file",
+        "dominant_target_type": "modprobe_configuration_file",
+        "dominant_postcondition": "file_content"
+      },
+      "decision_boundary": "Choose ACT-006 when the expressed transition uses operator `add` over namespace `file` and its target/postcondition is closest to `modprobe_configuration_file` / `file_content`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-036"
+        },
+        {
+          "action_id": "ACT-005"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-002",
+      "canonical_name": "RUN_PROCESS",
+      "definition": "A HOST mitigation transition applying `run` in the `process` namespace, typically targeting `software` to establish `execution_privilege`.",
+      "transition_signature": {
+        "operator_family": "run",
+        "target_namespace": "process",
+        "dominant_target_type": "software",
+        "dominant_postcondition": "execution_privilege"
+      },
+      "decision_boundary": "Choose ACT-002 when the expressed transition uses operator `run` over namespace `process` and its target/postcondition is closest to `software` / `execution_privilege`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-001"
+        },
+        {
+          "action_id": "ACT-024"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-003",
+      "canonical_name": "SCAN_SYSTEM",
+      "definition": "A HOST mitigation transition applying `scan` in the `other` namespace, typically targeting `mobile_data_exchange_method` to establish `scan_state`.",
+      "transition_signature": {
+        "operator_family": "scan",
+        "target_namespace": "other",
+        "dominant_target_type": "mobile_data_exchange_method",
+        "dominant_postcondition": "scan_state"
+      },
+      "decision_boundary": "Choose ACT-003 when the expressed transition uses operator `scan` over namespace `other` and its target/postcondition is closest to `mobile_data_exchange_method` / `scan_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-007"
+        },
+        {
+          "action_id": "ACT-030"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-023",
+      "canonical_name": "CONFIGURE_FIREWALL",
+      "definition": "A HOST mitigation transition applying `implement` in the `firewall` namespace, typically targeting `firewall` to establish `firewall_state`.",
+      "transition_signature": {
+        "operator_family": "implement",
+        "target_namespace": "firewall",
+        "dominant_target_type": "firewall",
+        "dominant_postcondition": "firewall_state"
+      },
+      "decision_boundary": "Choose ACT-023 when the expressed transition uses operator `implement` over namespace `firewall` and its target/postcondition is closest to `firewall` / `firewall_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-020"
+        },
+        {
+          "action_id": "ACT-030"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-005",
+      "canonical_name": "ADD_CONFIGURATION",
+      "definition": "A HOST mitigation transition applying `add` in the `config` namespace, typically targeting `modprobe_configuration_file` to establish `config`.",
+      "transition_signature": {
+        "operator_family": "add",
+        "target_namespace": "config",
+        "dominant_target_type": "modprobe_configuration_file",
+        "dominant_postcondition": "config"
+      },
+      "decision_boundary": "Choose ACT-005 when the expressed transition uses operator `add` over namespace `config` and its target/postcondition is closest to `modprobe_configuration_file` / `config`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-040"
+        },
+        {
+          "action_id": "ACT-029"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-049",
+      "canonical_name": "DISABLE_NETWORK_INTERFACE",
+      "definition": "A HOST mitigation transition applying `disable` in the `interface` namespace, typically targeting `direct_network_connection` to establish `interface_state`.",
+      "transition_signature": {
+        "operator_family": "disable",
+        "target_namespace": "interface",
+        "dominant_target_type": "direct_network_connection",
+        "dominant_postcondition": "interface_state"
+      },
+      "decision_boundary": "Choose ACT-049 when the expressed transition uses operator `disable` over namespace `interface` and its target/postcondition is closest to `direct_network_connection` / `interface_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-048"
+        },
+        {
+          "action_id": "ACT-043"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-000",
+      "canonical_name": "HARDEN_SYSTEM",
+      "definition": "A HOST mitigation transition applying `harden` in the `other` namespace, typically targeting `workstation` to establish `hardening_state`.",
+      "transition_signature": {
+        "operator_family": "harden",
+        "target_namespace": "other",
+        "dominant_target_type": "workstation",
+        "dominant_postcondition": "hardening_state"
+      },
+      "decision_boundary": "Choose ACT-000 when the expressed transition uses operator `harden` over namespace `other` and its target/postcondition is closest to `workstation` / `hardening_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-027"
+        },
+        {
+          "action_id": "ACT-024"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-019",
+      "canonical_name": "RESTRICT_FIREWALL_ACCESS",
+      "definition": "A HOST mitigation transition applying `restrict` in the `firewall` namespace, typically targeting `sppa_t3000_firewall` to establish `access_state`.",
+      "transition_signature": {
+        "operator_family": "restrict",
+        "target_namespace": "firewall",
+        "dominant_target_type": "sppa_t3000_firewall",
+        "dominant_postcondition": "access_state"
+      },
+      "decision_boundary": "Choose ACT-019 when the expressed transition uses operator `restrict` over namespace `firewall` and its target/postcondition is closest to `sppa_t3000_firewall` / `access_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-018"
+        },
+        {
+          "action_id": "ACT-030"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-009",
+      "canonical_name": "RESTRICT_SECURITY_POLICY",
+      "definition": "A HOST mitigation transition applying `restrict` in the `config` namespace, typically targeting `security_policy` to establish `allowed_security_policies`.",
+      "transition_signature": {
+        "operator_family": "restrict",
+        "target_namespace": "config",
+        "dominant_target_type": "security_policy",
+        "dominant_postcondition": "allowed_security_policies"
+      },
+      "decision_boundary": "Choose ACT-009 when the expressed transition uses operator `restrict` over namespace `config` and its target/postcondition is closest to `security_policy` / `allowed_security_policies`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-039"
+        },
+        {
+          "action_id": "ACT-040"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-007",
+      "canonical_name": "MONITOR_SYSTEM",
+      "definition": "A HOST mitigation transition applying `monitor` in the `application_feature` namespace, typically targeting `notification_manager` to establish `monitoring_state`.",
+      "transition_signature": {
+        "operator_family": "monitor",
+        "target_namespace": "application_feature",
+        "dominant_target_type": "notification_manager",
+        "dominant_postcondition": "monitoring_state"
+      },
+      "decision_boundary": "Choose ACT-007 when the expressed transition uses operator `monitor` over namespace `application_feature` and its target/postcondition is closest to `notification_manager` / `monitoring_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-003"
+        },
+        {
+          "action_id": "ACT-030"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-027",
+      "canonical_name": "SET_PROTOCOL_SECURITY",
+      "definition": "A HOST mitigation transition applying `set` in the `protocol` namespace, typically targeting `secure_communication` to establish `communication_security`.",
+      "transition_signature": {
+        "operator_family": "set",
+        "target_namespace": "protocol",
+        "dominant_target_type": "secure_communication",
+        "dominant_postcondition": "communication_security"
+      },
+      "decision_boundary": "Choose ACT-027 when the expressed transition uses operator `set` over namespace `protocol` and its target/postcondition is closest to `secure_communication` / `communication_security`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-047"
+        },
+        {
+          "action_id": "ACT-013"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-038",
+      "canonical_name": "DISABLE_PORT",
+      "definition": "A HOST mitigation transition applying `disable` in the `port` namespace, typically targeting `tcp_udp_port` to establish `port_state`.",
+      "transition_signature": {
+        "operator_family": "disable",
+        "target_namespace": "port",
+        "dominant_target_type": "tcp_udp_port",
+        "dominant_postcondition": "port_state"
+      },
+      "decision_boundary": "Choose ACT-038 when the expressed transition uses operator `disable` over namespace `port` and its target/postcondition is closest to `tcp_udp_port` / `port_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-048"
+        },
+        {
+          "action_id": "ACT-014"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-025",
+      "canonical_name": "DISABLE_KERNEL_MODULE_LOAD",
+      "definition": "A HOST mitigation transition applying `disable` in the `kernel_module` namespace, typically targeting `kernel_module` to establish `boot_load_state`.",
+      "transition_signature": {
+        "operator_family": "disable",
+        "target_namespace": "kernel_module",
+        "dominant_target_type": "kernel_module",
+        "dominant_postcondition": "boot_load_state"
+      },
+      "decision_boundary": "Choose ACT-025 when the expressed transition uses operator `disable` over namespace `kernel_module` and its target/postcondition is closest to `kernel_module` / `boot_load_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-048"
+        },
+        {
+          "action_id": "ACT-017"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-035",
+      "canonical_name": "ENABLE_AUTHENTICATION",
+      "definition": "A HOST mitigation transition applying `enable` in the `authentication` namespace, typically targeting `authentication_challenge_password` to establish `authentication_state`.",
+      "transition_signature": {
+        "operator_family": "enable",
+        "target_namespace": "authentication",
+        "dominant_target_type": "authentication_challenge_password",
+        "dominant_postcondition": "authentication_state"
+      },
+      "decision_boundary": "Choose ACT-035 when the expressed transition uses operator `enable` over namespace `authentication` and its target/postcondition is closest to `authentication_challenge_password` / `authentication_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-033"
+        },
+        {
+          "action_id": "ACT-044"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-010",
+      "canonical_name": "BLOCK_APPLICATION_EXECUTION",
+      "definition": "A HOST mitigation transition applying `block` in the `application_feature` namespace, typically targeting `unauthorized_software` to establish `software_execution`.",
+      "transition_signature": {
+        "operator_family": "block",
+        "target_namespace": "application_feature",
+        "dominant_target_type": "unauthorized_software",
+        "dominant_postcondition": "software_execution"
+      },
+      "decision_boundary": "Choose ACT-010 when the expressed transition uses operator `block` over namespace `application_feature` and its target/postcondition is closest to `unauthorized_software` / `software_execution`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-032"
+        },
+        {
+          "action_id": "ACT-046"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-033",
+      "canonical_name": "USE_AUTHENTICATION",
+      "definition": "A HOST mitigation transition applying `use` in the `authentication` namespace, typically targeting `user_management_and_password_features` to establish `authentication_method`.",
+      "transition_signature": {
+        "operator_family": "use",
+        "target_namespace": "authentication",
+        "dominant_target_type": "user_management_and_password_features",
+        "dominant_postcondition": "authentication_method"
+      },
+      "decision_boundary": "Choose ACT-033 when the expressed transition uses operator `use` over namespace `authentication` and its target/postcondition is closest to `user_management_and_password_features` / `authentication_method`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-035"
+        },
+        {
+          "action_id": "ACT-044"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-045",
+      "canonical_name": "SET_ACCOUNT_PASSWORD_POLICY",
+      "definition": "A HOST mitigation transition applying `set` in the `account` namespace, typically targeting `user_account` to establish `password_state`.",
+      "transition_signature": {
+        "operator_family": "set",
+        "target_namespace": "account",
+        "dominant_target_type": "user_account",
+        "dominant_postcondition": "password_state"
+      },
+      "decision_boundary": "Choose ACT-045 when the expressed transition uses operator `set` over namespace `account` and its target/postcondition is closest to `user_account` / `password_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-044"
+        },
+        {
+          "action_id": "ACT-028"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-026",
+      "canonical_name": "PROTECT_ACCESS",
+      "definition": "A HOST mitigation transition applying `protect` in the `access_control` namespace, typically targeting `network_access` to establish `access_control`.",
+      "transition_signature": {
+        "operator_family": "protect",
+        "target_namespace": "access_control",
+        "dominant_target_type": "network_access",
+        "dominant_postcondition": "access_control"
+      },
+      "decision_boundary": "Choose ACT-026 when the expressed transition uses operator `protect` over namespace `access_control` and its target/postcondition is closest to `network_access` / `access_control`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-031"
+        },
+        {
+          "action_id": "ACT-028"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-042",
+      "canonical_name": "DISABLE_WEB_MODULE",
+      "definition": "A HOST mitigation transition applying `disable` in the `web_module` namespace, typically targeting `web_server` to establish `module_state`.",
+      "transition_signature": {
+        "operator_family": "disable",
+        "target_namespace": "web_module",
+        "dominant_target_type": "web_server",
+        "dominant_postcondition": "module_state"
+      },
+      "decision_boundary": "Choose ACT-042 when the expressed transition uses operator `disable` over namespace `web_module` and its target/postcondition is closest to `web_server` / `module_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-048"
+        },
+        {
+          "action_id": "ACT-025"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-004",
+      "canonical_name": "CLOSE_PORT",
+      "definition": "A HOST mitigation transition applying `close` in the `port` namespace, typically targeting `network_port` to establish `port_state`.",
+      "transition_signature": {
+        "operator_family": "close",
+        "target_namespace": "port",
+        "dominant_target_type": "network_port",
+        "dominant_postcondition": "port_state"
+      },
+      "decision_boundary": "Choose ACT-004 when the expressed transition uses operator `close` over namespace `port` and its target/postcondition is closest to `network_port` / `port_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-026"
+        },
+        {
+          "action_id": "ACT-034"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-013",
+      "canonical_name": "RESTRICT_TLS_CONFIGURATION",
+      "definition": "A HOST mitigation transition applying `restrict` in the `protocol` namespace, typically targeting `tls_protocols_and_cipher_suites` to establish `tls_protocols`.",
+      "transition_signature": {
+        "operator_family": "restrict",
+        "target_namespace": "protocol",
+        "dominant_target_type": "tls_protocols_and_cipher_suites",
+        "dominant_postcondition": "tls_protocols"
+      },
+      "decision_boundary": "Choose ACT-013 when the expressed transition uses operator `restrict` over namespace `protocol` and its target/postcondition is closest to `tls_protocols_and_cipher_suites` / `tls_protocols`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-043"
+        },
+        {
+          "action_id": "ACT-047"
+        }
+      ]
+    },
+    {
+      "action_id": "ACT-001",
+      "canonical_name": "RUN_APPLICATION_COMMAND",
+      "definition": "A HOST mitigation transition applying `run` in the `application_feature` namespace, typically targeting `command_line_option` to establish `scan_state`.",
+      "transition_signature": {
+        "operator_family": "run",
+        "target_namespace": "application_feature",
+        "dominant_target_type": "command_line_option",
+        "dominant_postcondition": "scan_state"
+      },
+      "decision_boundary": "Choose ACT-001 when the expressed transition uses operator `run` over namespace `application_feature` and its target/postcondition is closest to `command_line_option` / `scan_state`; do not classify solely from the high-level security goal or side effect.",
+      "nearest_confusable_actions": [
+        {
+          "action_id": "ACT-046"
+        },
+        {
+          "action_id": "ACT-034"
+        }
+      ]
+    }
+  ]
+}
